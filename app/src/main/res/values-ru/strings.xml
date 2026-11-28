@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">Блокирует рекламные SDK и ускоряет рекламные видео и таймеры, для каждого приложения отдельно.</string>
+
+    <string name="master_switch">Включено (общий выключатель)</string>
+    <string name="verbose_switch">Подробный лог (в журнал фреймворка)</string>
+    <string name="search_hint">Поиск приложений</string>
+
+    <string name="section_scope">Включено во фреймворке · %d</string>
+    <string name="section_scope_empty">В области действия модуля пока нет приложений.</string>
+    <string name="section_other">Остальные приложения (вне области)</string>
+    <string name="section_all">Все приложения</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="loading">Загрузка…</string>
+
+    <string name="summary_unknown">Настройки недоступны</string>
+    <string name="summary_master_off">Выключено (общий выключатель)</string>
+    <string name="summary_off">Выключено для этого приложения</string>
+    <string name="summary_block">Блокировка</string>
+    <string name="summary_native">всё видео</string>
+    <string name="summary_timers">таймеры</string>
+    <string name="summary_nothing">Ничего не включено</string>
+    <string name="summary_not_in_scope">Вне области: настройки не применяются</string>
+
+    <string name="menu_show_all">Показать остальные приложения</string>
+    <string name="menu_show_all_add">Показать остальные (долгое нажатие — добавить)</string>
+    <string name="menu_refresh">Обновить</string>
+    <string name="menu_reset">Сбросить все настройки</string>
+    <string name="reset_q">Сбросить все настройки?</string>
+    <string name="reset_msg">Удалит настройки всех приложений. Область действия не изменится.</string>
+    <string name="reset">Сбросить</string>
+
+    <string name="scope_add_q">Добавить приложение в область действия модуля?</string>
+    <string name="scope_remove_q">Убрать приложение из области действия модуля?</string>
+    <string name="scope_add">Добавить</string>
+    <string name="scope_button_add">Добавить в область действия</string>
+    <string name="scope_button_remove">Убрать из области действия</string>
+    <string name="scope_remove">Убрать</string>
+
+    <string name="status_modern_waiting">Ожидание Xposed-фреймворка. Включите модуль в Vector или используйте universal-сборку.</string>
+    <string name="status_modern_ok">%1$s · список = область действия. Долгое нажатие — убрать приложение.</string>
+    <string name="status_modern_no_prefs">%1$s: удалённые настройки недоступны: %2$s</string>
+    <string name="status_universal_inactive">Модуль не активен (или LSPatch). В приложениях действуют настройки по умолчанию: ×5, без блокировки.</string>
+    <string name="status_universal_loading">Чтение области действия (root)…</string>
+    <string name="status_universal_ok">%1$s · список = область действия.</string>
+    <string name="status_universal_ok_cli">%1$s · список = область действия. Долгое нажатие — добавить или убрать приложение (через CLI Vector).</string>
+    <string name="status_cli_failed">Не удалось изменить область действия: %1$s</string>
+    <string name="status_universal_no_scope">Не удалось прочитать область действия (%1$s). Показаны все приложения; работает только в отмеченных во фреймворке.</string>
+
+    <string name="app_footer">Применяется при следующем запуске приложения.</string>
+    <string name="app_not_in_scope">Не в области действия: добавьте в менеджере фреймворка.</string>
+    <string name="app_not_in_scope_modern">Не в области действия: добавьте кнопкой ниже или долгим нажатием в списке.</string>
+    <string name="app_enabled">Включено</string>
+    <string name="block_ads">Блокировать рекламу</string>
+    <string name="block_ads_footer">Известные SDK сообщают приложению, что рекламы нет. Может подвесить приложения, ждущие рекламу.</string>
+    <string name="block_store">Блокировать переходы в магазин</string>
+    <string name="block_store_footer">Реклама не сможет открыть Google Play или другой магазин (страницу, окно установки), а пока она на экране — никакие ссылки из приложения. Собственные ссылки приложения на магазин (оценить, обновить) работают.</string>
+    <string name="group_fast_forward">Ускорение рекламы</string>
+    <string name="fast_forward">Ускорять рекламу</string>
+    <string name="include_native">Включая нативное видео</string>
+    <string name="footer_enable_first">Сначала включите приложение.</string>
+    <string name="footer_blocked">Недоступно, пока включена блокировка — ускорять нечего.</string>
+    <string name="footer_fast_forward">Веб-реклама — всегда, нативные плееры — пока открыт полноэкранный рекламный экран. «Включая нативное видео» ускоряет всё видео MediaPlayer/ExoPlayer.</string>
+    <string name="group_countdowns">Таймеры рекламы</string>
+    <string name="rush_countdowns">Ускорять таймеры рекламы</string>
+    <string name="accelerate_clock">Ускорять часы</string>
+    <string name="footer_countdowns">Ускоряет отсчёт до закрытия/награды в веб-рекламе. «Ускорять часы» ускоряет и таймеры по реальному времени. Пока идёт видео — на паузе.</string>
+    <string name="group_speed">Скорость</string>
+    <string name="multiplier">Множитель (1–16)</string>
+    <string name="footer_speed">По умолчанию 5; выше — больше расход батареи. Если награда не засчитывается — 3–4.</string>
+    <string name="open_app_info">О приложении (остановить)</string>
+    <string name="restart_hint">Остановите приложение, чтобы применить изменения.</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_scope">Область действия модуля</string>
+    <string name="settings_root_scope">Менять область действия через root (CLI Vector)</string>
+    <string name="settings_root_scope_footer">Добавляет и убирает приложения через консольную утилиту Vector, поэтому можно добавить и те, которых нет в списке самого Vector. Работает кнопкой «Добавить / Убрать» на странице приложения и долгим нажатием в списке.</string>
+    <string name="root_scope_off">Выключено.</string>
+    <string name="root_scope_no_root">Недоступно: %1$s.</string>
+    <string name="root_scope_no_cli">Недоступно: CLI Vector не найден (фреймворк: %1$s). CLI есть в Vector 2.1 и новее, в LSPosed его нет.</string>
+    <string name="root_scope_ready">Готово: %1$s (%2$s)</string>
+    <string name="root_scope_via_daemon">найден по работающей службе Vector</string>
+    <string name="root_scope_via_id">модуль zygisk_vector</string>
+    <string name="root_scope_via_fork">совместимый с Vector модуль</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_system">Как в системе</string>
+    <string name="settings_version">Ads Speed %1$s (сборка %2$d)</string>
+</resources>

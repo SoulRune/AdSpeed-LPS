@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ads Speed</string>
+    <string name="xposed_description">Blocks ad SDKs and speeds up ad videos and countdowns, per app.</string>
+
+    <string name="master_switch">Enabled (master)</string>
+    <string name="verbose_switch">Verbose log (framework log)</string>
+    <string name="search_hint">Search apps</string>
+
+    <string name="section_scope">Enabled in the framework · %d</string>
+    <string name="section_scope_empty">No apps in the module scope yet.</string>
+    <string name="section_other">Other apps (not in scope)</string>
+    <string name="section_all">All apps</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="loading">Loading…</string>
+
+    <string name="summary_unknown">Settings unavailable</string>
+    <string name="summary_master_off">Off (master switch)</string>
+    <string name="summary_off">Off for this app</string>
+    <string name="summary_block">Block ads</string>
+    <string name="summary_native">all video</string>
+    <string name="summary_timers">countdowns</string>
+    <string name="summary_nothing">Nothing enabled</string>
+    <string name="summary_not_in_scope">Not in scope: settings are not applied</string>
+
+    <string name="menu_show_all">Show other apps</string>
+    <string name="menu_show_all_add">Show other apps (long-press to add)</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_reset">Reset all settings</string>
+    <string name="reset_q">Reset all settings?</string>
+    <string name="reset_msg">Clears every app\'s settings. The scope is not changed.</string>
+    <string name="reset">Reset</string>
+
+    <string name="scope_add_q">Add this app to the module scope?</string>
+    <string name="scope_remove_q">Remove this app from the module scope?</string>
+    <string name="scope_add">Add</string>
+    <string name="scope_button_add">Add to module scope</string>
+    <string name="scope_button_remove">Remove from module scope</string>
+    <string name="scope_remove">Remove</string>
+
+    <string name="status_modern_waiting">Waiting for the Xposed framework. Enable the module in Vector, or use the universal build.</string>
+    <string name="status_modern_ok">%1$s · list = module scope. Long-press to remove an app.</string>
+    <string name="status_modern_no_prefs">%1$s: remote preferences failed: %2$s</string>
+    <string name="status_universal_inactive">Module not active (or LSPatch). Apps use the defaults: fast-forward ×5, no blocking.</string>
+    <string name="status_universal_loading">Reading the module scope (root)…</string>
+    <string name="status_universal_ok">%1$s · list = module scope.</string>
+    <string name="status_universal_ok_cli">%1$s · list = module scope. Long-press to add or remove an app (through the Vector CLI).</string>
+    <string name="status_cli_failed">Scope change failed: %1$s</string>
+    <string name="status_universal_no_scope">Can\'t read the scope (%1$s). Showing all apps; only apps ticked in the framework are affected.</string>
+
+    <string name="app_footer">Applies on the next launch of the app.</string>
+    <string name="app_not_in_scope">Not in the module scope: add it in the framework manager.</string>
+    <string name="app_not_in_scope_modern">Not in the module scope: add it with the button below or by long-pressing it in the list.</string>
+    <string name="app_enabled">Enabled</string>
+    <string name="block_ads">Block ads</string>
+    <string name="block_ads_footer">The app gets \"no ad available\" from known SDKs. May stall apps that wait for an ad.</string>
+    <string name="block_store">Block store redirects</string>
+    <string name="block_store_footer">Ads can\'t open Google Play or another app store (store page, install overlay), and no link leaves the app while an ad is on screen. The app\'s own store links (rate, update) still work.</string>
+    <string name="group_fast_forward">Fast-forward ads</string>
+    <string name="fast_forward">Fast-forward ads</string>
+    <string name="include_native">Include native video</string>
+    <string name="footer_enable_first">Enable this app first.</string>
+    <string name="footer_blocked">Disabled while Block ads is on - there\'s no ad to speed up.</string>
+    <string name="footer_fast_forward">Web ads always; native players while a full-screen ad is open. \"Include native video\" speeds up all MediaPlayer/ExoPlayer video.</string>
+    <string name="group_countdowns">Ad countdowns</string>
+    <string name="rush_countdowns">Rush ad countdowns</string>
+    <string name="accelerate_clock">Accelerate clock</string>
+    <string name="footer_countdowns">Speeds up close/reward countdowns in web ads. \"Accelerate clock\" also speeds up wall-clock timers. Paused while a video is playing.</string>
+    <string name="group_speed">Speed</string>
+    <string name="multiplier">Multiplier (1–16)</string>
+    <string name="footer_speed">Default 5; higher costs more battery. If rewards stop counting, try 3–4.</string>
+    <string name="open_app_info">App info (force stop)</string>
+    <string name="restart_hint">Force stop the app to apply changes.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_scope">Module scope</string>
+    <string name="settings_root_scope">Change the scope with root (Vector CLI)</string>
+    <string name="settings_root_scope_footer">Adds and removes apps through Vector\'s command-line tool, so apps missing from Vector\'s own list can be added too. Uses the Add / Remove button on an app\'s page and long-press in the list.</string>
+    <string name="root_scope_off">Off.</string>
+    <string name="root_scope_no_root">Unavailable: %1$s.</string>
+    <string name="root_scope_no_cli">Unavailable: no Vector CLI found (framework: %1$s). Vector 2.1 and newer have one; LSPosed doesn\'t.</string>
+    <string name="root_scope_ready">Ready: %1$s (%2$s)</string>
+    <string name="root_scope_via_daemon">found from the running Vector daemon</string>
+    <string name="root_scope_via_id">module zygisk_vector</string>
+    <string name="root_scope_via_fork">Vector-compatible module</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_version">Ads Speed %1$s (build %2$d)</string>
+</resources>
