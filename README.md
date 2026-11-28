@@ -11,6 +11,9 @@ Xposed port of [Un-JailedSpeedAds](https://github.com/SoulRune/Un-JailedSpeedAds
 
 The hooks are the same; only the link to the framework differs. Install one build at a time; settings don't carry over between them.
 
+## Screenshots
+<img width="405" height="817" alt="Screenshot_20261128-164200_Ads Speed" src="https://github.com/user-attachments/assets/66934acd-ad0e-4984-9a72-b397200e2fba" /><img width="405" height="817" alt="Screenshot_20261128-164216_Ads Speed" src="https://github.com/user-attachments/assets/d8565a11-b2a1-4fd1-ac9f-fff5eac9b87d" />
+
 ## Settings
 
 Apps are picked in the framework's scope; the module lists them with their own settings.
